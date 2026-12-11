@@ -62,3 +62,7 @@ A curated list of papers and code on perceptive humanoid locomotion.
 | 2024 | **Learning Humanoid Locomotion with Perceptive Internal Model (PIM)** | [arXiv 2024.11](https://arxiv.org/abs/2411.14386) | Coming soon | [Web](https://junfenglong.com/PIM/) |
 | 2024 | **Real-Time Polygonal Semantic Mapping for Humanoid Robot Stair Climbing** | [arXiv 2024.11](https://arxiv.org/abs/2411.01919) | [GitHub](https://github.com/BTFrontier/polygon_mapping) | — |
 | 2024 | **Humanoid Parkour Learning** | [arXiv 2024.06](https://arxiv.org/abs/2406.10759) | — | [Web](https://humanoid4parkour.github.io/) |
+
+## Resources
+
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
